@@ -9,8 +9,8 @@ jobs:
 
       - name: Print Multiple lines
         run: |
-          echo "HI"
-          echo "HELLO"
+          echo "HI $RUNNER_OS"
+          echo "HELLO "$GITHUB_REPOSITORY"
         
     
       
