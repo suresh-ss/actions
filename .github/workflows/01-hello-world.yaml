@@ -10,7 +10,7 @@ jobs:
       - name: Print Multiple lines
         run: |
           echo "HI $RUNNER_OS"
-          echo "HELLO "$GITHUB_REPOSITORY"
+          echo "HELLO $GITHUB_REPOSITORY"
         
     
       
